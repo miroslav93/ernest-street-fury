@@ -1,0 +1,21 @@
+# Local references and working artwork
+/main character/
+/enemies/
+/art/
+/docs/artwork.json
+/docs/hero-*.jpg
+/docs/hero-*.png
+/docs/knocked-out.jpg
+
+# Generated files and local configuration
+/.git-local/
+/dist/
+node_modules/
+*.log
+*.bundle
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
